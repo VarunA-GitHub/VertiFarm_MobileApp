@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "VertiFarm",
+    "slug": "Vertifarm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vertifarmmobileapp"
+    },
+    "android": {
+      "package": "com.vertifarmmobileapp"  
+    },
+    "platforms": ["ios", "android", "web"],
+    "description": "Smart vertical farming management app for monitoring and controlling soil-based vertical towers",
+    "githubUrl": "https://github.com/instamobile/react-native-firebase"
+  }
+}
